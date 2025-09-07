@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta
+      name="description"
+      content="Portfolio modern dengan desain elegan, responsif, dan dark mode."
+    />
+
+    <meta property="og:title" content="Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio modern dengan desain elegan, responsif, dan dark mode."
+    />
+    <meta property="og:type" content="website" />
+
+    <title>Portfolio Saya</title>
+    <link rel="icon" href="assets/MRDC.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#hero" class="brand"
+          >Portfolio <span class="accent">Rizky</span></a
+        >
+        <nav class="site-nav" aria-label="Utama">
+          <button
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="nav-list"
+            aria-label="Buka navigasi"
+          >
+            ☰
+          </button>
+          <ul id="nav-list">
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#skills">Keahlian</a></li>
+            <li><a href="#projects">Proyek</a></li>
+            <li><a href="#experience">Pengalaman</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" aria-label="Ganti tema" title="Ganti tema">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <p class="eyebrow reveal">Halo, Saya</p>
+            <h1 class="headline reveal">Muhamad Rizky Dwi Cahyo</h1>
+            <p class="subhead reveal">
+              • Mahasiswa • Frontend Developer Beginner • Pembelajar IT
+            </p>
+            <div class="hero-cta reveal">
+              <a class="btn primary" href="#projects">Lihat Proyek</a>
+              <a class="btn ghost" href="#contact">Hubungi Saya</a>
+            </div>
+            <ul class="quick-stats reveal" aria-label="Statistik singkat">
+              <li><strong>Pemula</strong> Pengalaman Di Bidang IT</li>
+              <li><strong>2</strong> Proyek selesai</li>
+              <li><strong>100%</strong> Komitmen, Semangat Belajar</li>
+            </ul>
+          </div>
+          <div class="hero-media reveal" aria-hidden="true">
+            <div class="blob"></div>
+            <img src="assets/fotosaya.jpg" alt="Ilustrasi kerja kreatif" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container grid two">
+          <div class="reveal">
+            <h2>Tentang Saya</h2>
+            <p>
+              Saya seorang Pemula di bidang IT, saya tertarik dengan bidang IT
+              khususnya di bidang frontend developer dan sangat tetarik untuk
+              mempelajari di bidang lainnya. Di luar akademik saya juga menyukai
+              olahraga termasuk sepak bola dan suka bermain game.
+            </p>
+            <p>
+              Saat ini saya masih kuliah di Universitas Sains Dan Teknologi
+              Indonesia semester 7 dan sekarang saya sedang intern di Dinas
+              komunikasi Dan informatika statisktik Provinsi Riau.
+            </p>
+            <div class="about-cta">
+              <a class="btn" href="#contact">Ayo kolaborasi</a>
+              <a class="btn ghost" href="#skills">Keahlian</a>
+            </div>
+          </div>
+          <ul class="highlights reveal">
+            <li>Perf-first mindset dan best practices</li>
+            <li>Komunikasi jelas, dokumentasi rapi</li>
+            <li>Problem solving pragmatis</li>
+            <li>Personality yang adaptif dan kolaboratif</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section muted" id="skills">
+        <div class="container">
+          <h2 class="reveal">Keahlian</h2>
+          <div class="skills-grid reveal">
+            <article class="card">
+              <h3>Frontend</h3>
+              <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>React, Next.js</li>
+                <p>*Combine Support Artificial Intelligence</p>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>UI/UX</h3>
+              <p>(Still Studying)</p>
+              <ul>
+                <li>Design Systems, Figma</li>
+                <li>Animasi & Interaksi</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Olahraga</h3>
+              <ul>
+                <li>
+                  Sepak Bola 
+                </li>
+                <li>
+                  Futsal
+                </li>
+                <li>
+                  Vollyball
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="reveal">Proyek Unggulan</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <img src="images/Portfolio.png" alt="Preview Proyek 1" />
+              <div class="project-content">
+                <h3>Portfolio Pribadi</h3>
+                <p>
+                  Project Portfolio Saya Ini Adalah Project Pertama Dalam
+                  Membuat Frontend Menggunakan Tambahan JavaScript.
+                </p>
+                <div class="tags">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+              </div>
+            </article>
+            <article class="project-card reveal">
+              <img src="images/websitekominfo.png" alt="Preview Proyek 2" />
+              <div class="project-content">
+                <h3>Website Percobaan Kominfotik</h3>
+                <p>
+                  Website ini Adalah Website Percobaan Saya Yang Saya Bikin Pertama Kali
+                  Untuk Kominfo Kanwil Pekanbaru
+                </p>
+                <div class="tags"><span>HTML</span><span>CSS</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section muted" id="experience">
+        <div class="container">
+          <h2 class="reveal">Pengalaman</h2>
+          <div class="timeline reveal">
+            <article>
+              <div class="time">Agustus - September 2025</div>
+              <div class="role">Internship - Kominfotik Prov Riau</div>
+              <p>
+                Saya Sedang Magang Di Dinas Komunikasi Informatika Dan Statistik Provinsi Riau Di Bagian Riau Command Center Kantor Gubernur Riau.
+              </p>
+            </article>
+            <article>
+              <div class="time">2022 — Sekarang</div>
+              <div class="role">Kuliah - Teknik Informatika</div>
+              <p>
+                Saya Kuliah Di Universitas Sains Dan Teknologi Indonesia Pekanbaru, Riau.
+              </p>
+            </article>
+            <article>
+              <div class="time">2024</div>
+              <div class="role">Sales Promotion Boy</div>
+              <p>
+                Saya Bekerja Di <strong>Amero Jewellery</strong> Sebagai SPB. Pekerjaan Ini Saya Ambil Ketika Saya Libur Semester Kuliah Selama Sekitar 3 Mingguan.
+              </p>
+            </article>
+            <article>
+              <div class="time">2021 — 2022</div>
+              <div class="role">Sales Promotion Boy</div>
+              <p>
+                Saya Bekerja Di <strong>Erigo Tour Official</strong> Sebagai SPB Dan Setiap Harinya Tim Kami Selalu Mencapai Target Penjualan.
+              </p>
+            </article>
+            <article>
+              <div class="time">2019 — 2020</div>
+              <div class="role">Futsal - Sebagai Captain </div>
+              <p>
+                Juara 1 Se-Provinsi Riau turnamen Futsal MONE CUP ll
+              </p>
+            </article>
+             <article>
+              <div class="time">2018 — 2019</div>
+              <div class="role">Futsal - Sebagai Captain</div>
+              <p>
+                Masuk 8 Besar Regional Sumatera Di Ajang Turnamen Pocari Sweat Cup Dan 16 Besar di Turnamen Hydro Coco Cup/
+              </p>
+            </article>
+            <article>
+              <div class="time">2017 — 2018</div>
+              <div class="role">Futsal</div>
+              <p>
+                Juara 2 Se-Sumatera Di Turnamen Futsal SMA 5 Solok Selatan. Saya Beberapa Kali Di Tunjuk Sebagai Captain Di Lapangan.
+              </p>
+            </article>
+            <article>
+              <div class="time">2015 — 2016</div>
+              <div class="role">Sepak Bola</div>
+              <p>
+                Juara 3 Se-Provinsi Riau turnamen Sepak Bola Indonesia
+                  Grassroot Championship (IGC) Dan Dipilih Sebagai Perwakilan
+                  Dari Prov Riau Di Nasional (GBK) Jakarta Bersama Tim Batobo Kampar
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container grid two">
+          <div class="reveal">
+            <h2>Kontak</h2>
+            <p>
+              Tertarik bekerja sama? klik dibawah ini
+            </p>
+            <p>
+                Email :<strong> mhdriskydwicahyo24@gmail.com</strong>
+            </p>
+            <ul class="contact-list">
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/muhamad-risky-dwi-cahyo-6bb467281/"
+
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  Email : >linkedin Saya</a
+                  >
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/mrizkydwicahyo/"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  >Instagram</a>
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/6281317914705"
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  >Chat Via Whatsapp</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © <span id="year"></span> Muhamad Rizky Dwi Cahyo
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
